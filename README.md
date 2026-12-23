@@ -13,7 +13,7 @@ The Partner Chains Toolkit provides features for maintaining and securing Substr
 ## :books: Documentation
 
 - **Haddock API Docs**: [partner-chains-smart-contracts](https://input-output-hk.github.io/partner-chains-smart-contracts/partner-chains-smart-contracts/index.html)
-- **Changelog** [CHANGELOG.md](./CHANGELOG.md)
+- **Changelog**: [CHANGELOG.md](./CHANGELOG.md)
 
 ## :rocket: Getting Started
 
